@@ -7,7 +7,7 @@ Vista general de las **certificaciones** en **ciberseguridad**.
 
 ---
 
-<details open>
+<details>
 <summary><h2>🗡️ Ofensiva (infraestructura y Active Directory)</h2></summary>
 
 <br>

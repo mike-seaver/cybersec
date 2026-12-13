@@ -126,7 +126,7 @@ function mkt(){
 ```
 [↑ Volver al índice](#índice)
 
-#### mkt (alternativa)
+### mkt (alternativa)
 
 ```bash
 # mkt (versión ampliada): misma idea, con subcarpetas. Elige esta o la anterior.
